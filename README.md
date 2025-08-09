@@ -159,6 +159,9 @@ You can chat with DeepSeek-R1 on DeepSeek's official website: [chat.deepseek.com
 
 We also provide OpenAI-Compatible API at DeepSeek Platform: [platform.deepseek.com](https://platform.deepseek.com/)
 
+### Full Documentation
+See the new docs at `docs/index.md` for API usage, local serving, examples, prompts, and recommendations.
+
 ## 6. How to Run Locally
 
 ### DeepSeek-R1 Models
